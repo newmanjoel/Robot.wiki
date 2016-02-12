@@ -1,0 +1,1 @@
+The batteries that the initial system will use are AA batteries. 
